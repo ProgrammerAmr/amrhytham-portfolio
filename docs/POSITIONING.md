@@ -22,6 +22,8 @@ Clients can be Arabic-speaking or international. The website is in English.
 
 One feature, built small, tested on the client's own examples, and handed over with its results and limits written down.
 
+A prototype here means a small standalone app with one AI feature inside it, such as a page where the client uploads a file and gets a result. Adding features inside a client's existing software is not offered yet.
+
 "AI prototypes" on its own is too broad to remember. The site therefore always shows it as the three concrete services below.
 
 ## Why Amr
@@ -71,9 +73,9 @@ Each reason must be visible in a project, not only claimed.
 ## Contact
 
 - **Main action:** "Tell me about your project"
-- **Reply time:** [NEEDS INPUT]
+- **Reply time:** within one day
 - **Free first call:** [NEEDS INPUT]
-- **Prices:** [NEEDS INPUT]; show none until decided
+- **Prices:** not shown on the site; agreed per project
 
 ## Rules for the website
 
