@@ -12,6 +12,6 @@
 ## Portfolio architecture
 - Keep the portfolio as one page with section anchors, because the reference is a single-page portfolio.
 - Keep supplied project data separate from its presentation, because structured milestones and STAR content must remain reusable.
-- Reference uploaded media through Lovable Asset pointers, because the portfolio must serve the original portrait without committing binary media.
+- Import images from `src/assets` as normal files, because Lovable Asset pointers do not work outside Lovable.
 - Prebundle the portfolio's React-consuming dependencies together at startup, because late dependency discovery can mix React optimizer versions and crash hooks.
-- Isolate portfolio motion in reusable client-effect components with media-query cleanup and geometry-only CSS variables, because SSR must stay stable and touch/reduced-motion preferences must be respected.
+- Use motion only as short hover and press feedback in CSS, and never hide content until an animation or scroll, because the page must read without JavaScript and respect reduced motion.

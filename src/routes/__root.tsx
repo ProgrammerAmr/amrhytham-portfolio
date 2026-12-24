@@ -1,4 +1,3 @@
-import CursorGlow from "@/components/CursorGlow";
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import {
   Outlet,
@@ -80,15 +79,20 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
       { title: "Amr Hytham | AI & Data Science" },
-      { name: "description", content: "Amr Hytham's machine learning, data science, and computer vision portfolio." },
+      {
+        name: "description",
+        content: "Amr Hytham's machine learning, data science, and computer vision portfolio.",
+      },
       { name: "author", content: "Amr Hytham" },
       { property: "og:title", content: "Amr Hytham | AI & Data Science" },
-      { property: "og:description", content: "Practical AI projects, experience, and services by Amr Hytham." },
+      {
+        property: "og:description",
+        content: "Practical AI projects, experience, and services by Amr Hytham.",
+      },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
     ],
     links: [
-      { rel: "stylesheet", href: "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" },
       {
         rel: "stylesheet",
         href: appCss,
@@ -122,7 +126,6 @@ function RootComponent() {
   return (
     <QueryClientProvider client={queryClient}>
       {/* Required: nested routes render here. Removing <Outlet /> breaks all child routes. */}
-      <CursorGlow />
       <Outlet />
     </QueryClientProvider>
   );

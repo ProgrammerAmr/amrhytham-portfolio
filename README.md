@@ -2,8 +2,6 @@
 
 A one-page site for founders and small-business owners who want to try an AI idea as a small working app before paying for a full product. It shows what I offer, the projects behind it, and how to contact me.
 
-Live site: https://amrhytham-portfolio.lovable.app
-
 ## Run it
 
 You need [Bun](https://bun.sh).
