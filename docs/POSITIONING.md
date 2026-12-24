@@ -22,7 +22,7 @@ Clients can be Arabic-speaking or international. The website is in English.
 
 One feature, built small, tested on the client's own examples, and handed over with its results and limits written down.
 
-A prototype here means a small standalone app, usually a web app, with one AI feature inside it, such as a page where the client uploads a file and gets a result. Adding features inside a client's existing software is not offered yet.
+A prototype here means a small standalone app, either a web app or another kind of application, with one AI feature inside it, such as a page where the client uploads a file and gets a result. Adding features inside a client's existing software is not offered yet.
 
 "AI prototypes" on its own is too broad to remember. The site therefore always shows it as the three concrete services below.
 
@@ -42,7 +42,7 @@ Each reason must be visible in a project, not only claimed.
 - **They get:** a simple app that takes a file of messages, suggests who should handle each one, and flags urgent or unclear messages for a person. Plus a short report of its accuracy on their own examples.
 - **Client provides:** sample messages with private details removed, and the list of teams or categories.
 - **Not included:** automatic replies, fraud detection, or decisions without a person.
-- **Proof:** [Smart Support Triage](https://github.com/ProgrammerAmr/intent-system-for-Customer-support-), a course project. It suggested the right team for 97.1% of 3,080 public benchmark messages. It has not been tested on a real company's messages.
+- **Proof:** [Smart Support Triage](https://github.com/ProgrammerAmr/intent-system-for-Customer-support-). It suggested the right team for 97.1% of 3,080 public benchmark messages. It has not been tested on a real company's messages.
 
 ### 2. Count what happens in a video
 
@@ -51,7 +51,7 @@ Each reason must be visible in a project, not only claimed.
 - **Client provides:** sample video from a fixed camera, and permission to use it.
 - **Not included:** live cameras, face recognition, or number-plate reading.
 - **Agree before starting:** the software license. The current project uses Ultralytics YOLO, which needs a paid [Enterprise License](https://www.ultralytics.com/license) for commercial work unless the whole project is released as open source.
-- **Proof:** [Smart Object Counter](https://github.com/ProgrammerAmr/smart-object-counter), a university project by a team of five. It matched a hand count of 25 vehicles on one 30-second clip that was also used during development. Accuracy on new videos has not been measured.
+- **Proof:** [Smart Object Counter](https://github.com/ProgrammerAmr/smart-object-counter). It matched a hand count of 25 vehicles on one 30-second clip that was also used during development. Accuracy on new videos has not been measured.
 
 ### 3. Ask questions about your documents
 
@@ -61,7 +61,7 @@ Each reason must be visible in a project, not only claimed.
 - **They get:** a small assistant that answers from the documents they supply, shows the source, and says when it cannot find an answer.
 - **Client provides:** a small set of documents they are allowed to share, and real example questions.
 - **Not included:** legal, medical or financial advice, or connection to private systems.
-- **Proof:** partial. [OrbitCare](https://github.com/ProgrammerAmr/Orbit-Care), a hackathon prototype by a team of six, includes a document-retrieval component. It is not a standalone document assistant.
+- **Proof:** partial. [OrbitCare](https://github.com/ProgrammerAmr/Orbit-Care) includes a document-retrieval component. It is not a standalone document assistant.
 
 ## How every project works
 
@@ -81,7 +81,10 @@ Each reason must be visible in a project, not only claimed.
 
 - Lead with the client's problem and result. Tools come second.
 - Describe each project by what it does and its result. Do not discuss how it was built or who wrote the code.
-- Label every project as course, university, hackathon or personal, and say when it was a team project.
+- Leave out where a project came from (course, university, hackathon). Never present it as client work, a product in use, or one person's work when it was a team's.
+- Show the result, not only text: a before and after, a short screen recording, or a demo to try.
+- Write for someone non-technical. Say "sorts messages", not "intent classification". Keep tool names to one small line, or leave them out.
+- Write naturally: short, specific sentences. No buzzwords, stock phrases or big promises.
 - Do not claim clients, testimonials or production use that do not exist.
 - Always give the test conditions next to a number.
 - Do not describe Amr as an expert or as a beginner. Show the work.
