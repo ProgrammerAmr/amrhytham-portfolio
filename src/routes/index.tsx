@@ -4,7 +4,7 @@ import { ArrowDown, ArrowRight, ArrowUpRight, BrainCircuit, Code2, Cpu, Eye, Gra
 import { Button } from '@/components/ui/button'
 import { ProjectDetail } from '@/components/project-detail'
 import { AnimatedHeadline, TiltPortrait } from '@/components/portfolio-motion'
-import portrait from '@/assets/amr-hytham.png.asset.json'
+import portrait from '@/assets/amr-hytham.jpg'
 import { experiences, services, skillGroups, socialLinks } from '@/lib/portfolio-content'
 
 export const Route = createFileRoute('/')({
@@ -51,7 +51,7 @@ function Index() {
           <blockquote>“I don't stop at identifying a problem — I keep debugging, experimenting, and refining until I find a solution that works.”</blockquote>
           <div className="hero-actions"><Button variant="portfolio" asChild><a href="#projects">View Projects <ArrowRight /></a></Button><Button variant="portfolioOutline" asChild><a href={socialLinks.github} target="_blank" rel="noreferrer">GitHub <ArrowUpRight /></a></Button><Button variant="portfolioOutline" asChild><a href={socialLinks.linkedin} target="_blank" rel="noreferrer">LinkedIn <ArrowUpRight /></a></Button></div>
         </div>
-        <div className="portrait-area"><TiltPortrait><img src={portrait.url} alt="Amr Hytham" /></TiltPortrait><div className="portrait-badge"><span className="badge-symbol"><BrainCircuit size={23} /></span><div><strong>ML · DL · NLP · CV</strong><span>Model Deployment</span></div></div><span className="portrait-caption">A MINDSET BUILT FOR PROBLEM SOLVING</span></div>
+        <div className="portrait-area"><TiltPortrait><img src={portrait} alt="Amr Hytham" /></TiltPortrait><div className="portrait-badge"><span className="badge-symbol"><BrainCircuit size={23} /></span><div><strong>ML · DL · NLP · CV</strong><span>Model Deployment</span></div></div><span className="portrait-caption">A MINDSET BUILT FOR PROBLEM SOLVING</span></div>
       </div><a className="scroll-link" href="#about" aria-label="Scroll to About"><ArrowDown size={17} /></a></header>
       <div className="marquee" aria-hidden="true"><div>{Array.from({ length: 4 }, (_, i) => <span key={i}>MACHINE LEARNING <b>✳</b> DATA SCIENCE <b>✳</b> DEEP LEARNING <b>✳</b> COMPUTER VISION <b>✳</b> NLP <b>✳</b></span>)}</div></div>
       <section id="about" className="page-section"><div className="wrap"><SectionHeading number="02" title="About Me" /><div className="about-copy">
