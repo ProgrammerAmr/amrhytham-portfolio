@@ -9,7 +9,7 @@ export function SelectedWork() {
         {selectedWork.title}
       </h2>
 
-      <article className="triage-card">
+      <article id="smart-support-triage" className="triage-card">
         <div className="triage-intro">
           <h3>{triage.name}</h3>
           <p>{triage.summary}</p>
@@ -40,7 +40,7 @@ export function SelectedWork() {
       </article>
 
       <div className="work-end">
-        <article className="counter-card">
+        <article id="smart-object-counter" className="counter-card">
           <h3>{counter.name}</h3>
           <p className="counter-summary">{counter.summary}</p>
           {counter.media && (

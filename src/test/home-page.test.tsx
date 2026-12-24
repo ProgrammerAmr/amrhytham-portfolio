@@ -1,6 +1,12 @@
 import { fireEvent, render, screen, within } from "@testing-library/react";
 import { describe, expect, it } from "vitest";
-import { hero, mainAction, selectedWork, triagedMessages } from "@/lib/home-content";
+import {
+  hero,
+  mainAction,
+  selectedWork,
+  servicesSection,
+  triagedMessages,
+} from "@/lib/home-content";
 import { Route } from "@/routes/index";
 
 const HomePage = Route.options.component!;
@@ -45,11 +51,28 @@ describe("home page", () => {
     ]);
   });
 
-  it("has a section on the page for every menu link", () => {
+  it("offers two services, each with its limits, and leads other ideas to contact", () => {
     render(<HomePage />);
 
-    const menu = within(screen.getByRole("navigation", { name: "Main", hidden: true }));
-    for (const link of menu.getAllByRole("link", { hidden: true })) {
+    const section = within(screen.getByRole("region", { name: "What I can build for you" }));
+
+    expect(section.getAllByRole("article")).toHaveLength(2);
+    for (const service of servicesSection.services) {
+      expect(section.getByText(service.notIncluded)).toBeInTheDocument();
+    }
+    expect(section.getByRole("link", { name: "Tell me about it" })).toHaveAttribute(
+      "href",
+      "#contact",
+    );
+  });
+
+  it("has a target on the page for every link inside it", () => {
+    render(<HomePage />);
+
+    const links = document.querySelectorAll('a[href^="#"]');
+
+    expect(links.length).toBeGreaterThan(0);
+    for (const link of links) {
       expect(document.querySelector(link.getAttribute("href")!)).not.toBeNull();
     }
   });

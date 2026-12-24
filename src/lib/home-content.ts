@@ -117,3 +117,40 @@ export const selectedWork = {
     media: null as Clip | null,
   },
 };
+
+/** Facts come from docs/POSITIONING.md. Change them there first. */
+export const servicesSection = {
+  title: "What I can build for you",
+  services: [
+    {
+      name: "Sort incoming messages",
+      forYou: "For you if a small team reads your customer messages and forwards them by hand.",
+      youGet: [
+        "A simple app. You give it a file of messages, and it suggests who should handle each one.",
+        "Urgent or unclear messages are flagged, so a person reads them.",
+        "A short report of how often it was right on your own examples.",
+      ],
+      youSend:
+        "Sample messages with private details removed, and your list of teams or categories.",
+      notIncluded: "Automatic replies, fraud detection, or decisions without a person.",
+      project: { label: "See the message sorting project", href: "#smart-support-triage" },
+    },
+    {
+      name: "Count what happens in a video",
+      forYou: "For you if you count vehicles by watching recorded video.",
+      youGet: [
+        "Your video, with each counted vehicle marked.",
+        "The counts in a file you can open as a spreadsheet.",
+        "A comparison with a hand count on your own clip.",
+      ],
+      youSend: "Sample video from a camera that stays in one place, and permission to use it.",
+      notIncluded: "Live cameras, face recognition, or reading number plates.",
+      project: { label: "See the vehicle counting project", href: "#smart-object-counter" },
+    },
+  ],
+  otherIdea: {
+    before: "Have a different idea? ",
+    link: { label: "Tell me about it", href: mainAction.href },
+    after: ", and I'll say honestly whether a small app can test it.",
+  },
+};

@@ -48,6 +48,7 @@
   --text-small: 0.875rem;
   --text-body: 1rem;
   --text-lead: 1rem;
+  --text-large: 1.125rem;
   --text-card: 1.25rem;
   --text-section: 1.625rem;
   --text-headline: 1.8125rem;
@@ -88,6 +89,7 @@
 @media (min-width: 60rem) {
   :root {
     --text-lead: 1.125rem;
+    --text-large: 1.25rem;
     --text-card: 1.5rem;
     --text-section: 2.25rem;
     --text-headline: 3rem;
@@ -587,6 +589,92 @@ h1 {
   }
 }
 
+/* Services: two uneven columns split by a rule, no cards */
+.services {
+  padding-block: var(--space-12);
+  background: var(--slip);
+}
+.service {
+  margin-top: var(--space-8);
+  padding-top: var(--space-6);
+  border-top: 2px solid var(--ink);
+}
+.service h3 {
+  font-size: var(--text-card);
+  line-height: 1.2;
+  font-weight: 600;
+}
+.service h4 {
+  margin-top: var(--space-6);
+  font-weight: 600;
+}
+.service-for {
+  margin-top: var(--space-2);
+  color: var(--ink-second);
+}
+.service-gets {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font-size: var(--text-large);
+  line-height: 1.4;
+}
+.service-gets li {
+  padding-block: var(--space-3) var(--space-2);
+  border-bottom: 1px solid var(--rule);
+}
+.service-limits {
+  color: var(--ink-second);
+  font-size: var(--text-small);
+}
+.service-limits h4 {
+  margin-top: var(--space-5);
+  color: var(--ink);
+}
+.service .text-link {
+  margin-top: var(--space-4);
+}
+.other-idea {
+  max-width: 36rem;
+  margin-top: var(--space-12);
+  font-size: var(--text-large);
+  line-height: 1.4;
+}
+.other-idea a {
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 0.25em;
+}
+.other-idea a:hover {
+  text-decoration-thickness: 2px;
+}
+@media (min-width: 60rem) {
+  .services {
+    padding-block: var(--space-16) var(--space-24);
+  }
+  .service-columns {
+    display: grid;
+    grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
+    margin-top: var(--space-10);
+  }
+  .service {
+    margin-top: 0;
+    padding-top: 0;
+    border-top: 0;
+  }
+  .service:first-child {
+    padding-right: var(--space-14);
+  }
+  .service + .service {
+    padding-left: var(--space-14);
+    border-left: 2px solid var(--ink);
+  }
+  .service:first-child .service-gets {
+    font-size: var(--text-card);
+    line-height: 1.35;
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   *,
   *::before,
@@ -850,59 +938,6 @@ h1 {
   font-size: 12px;
   padding: 4px 12px;
 }
-.services-grid {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 20px;
-}
-.service-item {
-  padding: 30px;
-  border: 1px solid var(--border);
-  border-radius: 20px;
-  transition:
-    transform 0.35s,
-    background 0.35s;
-}
-.service-item:hover {
-  transform: translateY(-5px);
-  background: var(--secondary);
-}
-.service-top {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  margin-bottom: 25px;
-}
-.service-top span {
-  color: var(--muted-foreground);
-  font-size: 13px;
-}
-.service-item h3 {
-  font-size: 20px;
-  font-weight: 600;
-  margin-bottom: 12px;
-}
-.service-item > p {
-  font-size: 14px;
-  color: var(--muted-foreground);
-  line-height: 1.8;
-}
-.deliverables {
-  border-top: 1px solid var(--border);
-  padding-top: 16px;
-  margin-top: 20px;
-  font-size: 12px;
-  color: var(--muted-foreground);
-}
-.deliverables strong {
-  color: var(--foreground);
-  font-weight: 600;
-}
-.services-closing {
-  font-size: 30px;
-  font-weight: 600;
-  margin-top: 40px;
-}
 .contact-section {
   position: relative;
   overflow: hidden;
@@ -1002,9 +1037,6 @@ h1 {
   color: var(--muted-foreground);
 }
 @media (max-width: 1000px) {
-  .services-grid {
-    grid-template-columns: 1fr 1fr;
-  }
   .section-heading h2 {
     font-size: 60px;
   }
@@ -1069,16 +1101,6 @@ h1 {
   }
   .organization {
     font-size: 14px;
-  }
-  .services-grid {
-    grid-template-columns: 1fr;
-    gap: 16px;
-  }
-  .service-item {
-    padding: 25px;
-  }
-  .services-closing {
-    font-size: 25px;
   }
   .contact-section h3 {
     font-size: 40px;

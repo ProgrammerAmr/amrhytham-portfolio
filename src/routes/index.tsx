@@ -1,19 +1,11 @@
 import { createFileRoute } from "@tanstack/react-router";
-import {
-  ArrowUpRight,
-  BrainCircuit,
-  Code2,
-  Cpu,
-  Eye,
-  GraduationCap,
-  Layers,
-  Sparkles,
-} from "lucide-react";
+import { ArrowUpRight, GraduationCap } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Hero } from "@/components/hero";
 import { SelectedWork } from "@/components/selected-work";
+import { Services } from "@/components/services";
 import { SiteHeader } from "@/components/site-header";
-import { experiences, services, skillGroups, socialLinks } from "@/lib/portfolio-content";
+import { experiences, skillGroups, socialLinks } from "@/lib/portfolio-content";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -37,8 +29,6 @@ export const Route = createFileRoute("/")({
   component: Index,
 });
 
-const serviceIcons = [BrainCircuit, Layers, Cpu, Eye, Code2, Sparkles];
-
 function SectionHeading({ number, title }: { number: string; title: string }) {
   return (
     <div className="section-heading">
@@ -60,6 +50,7 @@ function Index() {
       <main id="main" tabIndex={-1}>
         <Hero />
         <SelectedWork />
+        <Services />
         {/* Old sections below. Each one is replaced in its own step. */}
         <section id="about" className="page-section">
           <div className="wrap">
@@ -155,32 +146,6 @@ function Index() {
                 </article>
               ))}
             </div>
-          </div>
-        </section>
-        <section id="services" className="page-section">
-          <div className="wrap">
-            <SectionHeading number="06" title="Services" />
-            <div className="services-grid">
-              {services.map((service, i) => {
-                const Icon = serviceIcons[i] ?? BrainCircuit;
-                return (
-                  <article className="service-item" key={service.title}>
-                    <div className="service-top">
-                      <Icon size={25} />
-                      <span>{String(i + 1).padStart(2, "0")}</span>
-                    </div>
-                    <h3>{service.title}</h3>
-                    <p>{service.description}</p>
-                    <div className="deliverables">
-                      <strong>Deliverables:</strong> {service.deliverables}
-                    </div>
-                  </article>
-                );
-              })}
-            </div>
-            <p className="services-closing">
-              Let's turn data into <span className="mark">impact.</span>
-            </p>
           </div>
         </section>
         <section id="contact" className="page-section contact-section">
