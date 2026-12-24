@@ -5,7 +5,6 @@ export const mainAction = { label: "Tell me about your project", href: "#contact
 export const navLinks = [
   { label: "Work", href: "#work" },
   { label: "Services", href: "#services" },
-  { label: "How it works", href: "#how-it-works" },
   { label: "About", href: "#about" },
 ];
 
@@ -83,4 +82,38 @@ export const triagePreview = {
   caption: "Sorted by Smart Support Triage. 7 of its 29 sample messages, not from real customers.",
   /** The unsorted order is ours. Narrow screens show fewer. */
   pileOrder: ["s21", "s12", "s17", "s02", "s28", "s06", "s04"],
+};
+
+export type Clip = { src: string; description: string };
+
+export const selectedWork = {
+  title: "Selected work",
+  triage: {
+    name: "Smart Support Triage",
+    summary:
+      "Reads customer messages, suggests who should handle each one, and flags the urgent ones for a person.",
+    link: {
+      label: "See it on GitHub",
+      href: "https://github.com/ProgrammerAmr/intent-system-for-Customer-support-",
+    },
+    /** Real app output, from the same run as `triagedMessages`. The reason is the app's own words. */
+    example: {
+      id: "s03",
+      message: "There's a payment on my statement I don't recognise from a shop in Lisbon.",
+      status: "Urgent review",
+      team: "Cards",
+      reason: "Says the customer does not recognise something.",
+    } satisfies TriagedMessage & { reason: string },
+    exampleCaption: "A sample message, not from a real customer.",
+    result: "It chose the right team for 97.1% of 3,080 messages.",
+    conditions: "Tested on a public collection of banking messages, not a real company's inbox.",
+  },
+  counter: {
+    name: "Smart Object Counter",
+    summary: "Counts the vehicles that cross a line you draw on a recorded video.",
+    result:
+      "On one 30-second clip, its total matched a person's count: 25 vehicles. A closer check showed it missed at least two and counted at least two extra, so the mistakes evened out. That clip was also used while making the app. New videos are not measured yet.",
+    /** Add a clip here when there is one. Without it the card is text only. */
+    media: null as Clip | null,
+  },
 };

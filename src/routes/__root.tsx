@@ -78,13 +78,13 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Amr Hytham | AI & Data Science" },
+      { title: "Amr Hytham | Small AI apps you can try" },
       {
         name: "description",
         content: "Amr Hytham's machine learning, data science, and computer vision portfolio.",
       },
       { name: "author", content: "Amr Hytham" },
-      { property: "og:title", content: "Amr Hytham | AI & Data Science" },
+      { property: "og:title", content: "Amr Hytham | Small AI apps you can try" },
       {
         property: "og:description",
         content: "Practical AI projects, experience, and services by Amr Hytham.",

@@ -10,21 +10,21 @@ import {
   Sparkles,
 } from "lucide-react";
 import { Button } from "@/components/ui/button";
-import { ProjectDetail } from "@/components/project-detail";
 import { Hero } from "@/components/hero";
+import { SelectedWork } from "@/components/selected-work";
 import { SiteHeader } from "@/components/site-header";
 import { experiences, services, skillGroups, socialLinks } from "@/lib/portfolio-content";
 
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "Amr Hytham | AI & Machine Learning Engineer" },
+      { title: "Amr Hytham | Small AI apps you can try" },
       {
         name: "description",
         content:
           "Explore Amr Hytham’s machine learning, data science, deep learning, and computer vision projects, skills, and services.",
       },
-      { property: "og:title", content: "Amr Hytham | AI & Machine Learning Engineer" },
+      { property: "og:title", content: "Amr Hytham | Small AI apps you can try" },
       {
         property: "og:description",
         content:
@@ -59,6 +59,7 @@ function Index() {
       <SiteHeader />
       <main id="main" tabIndex={-1}>
         <Hero />
+        <SelectedWork />
         {/* Old sections below. Each one is replaced in its own step. */}
         <section id="about" className="page-section">
           <div className="wrap">
@@ -180,12 +181,6 @@ function Index() {
             <p className="services-closing">
               Let's turn data into <span className="mark">impact.</span>
             </p>
-          </div>
-        </section>
-        <section id="work" className="page-section">
-          <div className="wrap">
-            <SectionHeading number="07" title="Projects" />
-            <ProjectDetail />
           </div>
         </section>
         <section id="contact" className="page-section contact-section">
