@@ -74,7 +74,7 @@ Each reason must be visible in a project, not only claimed.
 
 - **Main action:** "Tell me about your project"
 - **Reply time:** within one day
-- **Free first call:** [NEEDS INPUT]
+- **First call:** free, 20 minutes
 - **Prices:** not shown on the site; agreed per project
 
 ## Rules for the website
