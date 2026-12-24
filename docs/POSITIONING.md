@@ -51,7 +51,7 @@ Each reason must be visible in a project, not only claimed.
 - **Client provides:** sample video from a fixed camera, and permission to use it.
 - **Not included:** live cameras, face recognition, or number-plate reading.
 - **Agree before starting:** the software license. The current project uses Ultralytics YOLO, which needs a paid [Enterprise License](https://www.ultralytics.com/license) for commercial work unless the whole project is released as open source.
-- **Proof:** [Smart Object Counter](https://github.com/ProgrammerAmr/smart-object-counter). It matched a hand count of 25 vehicles on one 30-second clip that was also used during development. Accuracy on new videos has not been measured.
+- **Proof:** [Smart Object Counter](https://github.com/ProgrammerAmr/smart-object-counter). On one 30-second clip, its total matched a person's count: 25 vehicles. A closer check showed it missed at least two and counted at least two extra, so the mistakes evened out. That clip was also used while making the app. New videos are not measured yet.
 
 ### 3. Ask questions about your documents
 
