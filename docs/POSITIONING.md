@@ -22,7 +22,7 @@ Clients can be Arabic-speaking or international. The website is in English.
 
 One feature, built small, tested on the client's own examples, and handed over with its results and limits written down.
 
-A prototype here means a small standalone app with one AI feature inside it, such as a page where the client uploads a file and gets a result. Adding features inside a client's existing software is not offered yet.
+A prototype here means a small standalone app, usually a web app, with one AI feature inside it, such as a page where the client uploads a file and gets a result. Adding features inside a client's existing software is not offered yet.
 
 "AI prototypes" on its own is too broad to remember. The site therefore always shows it as the three concrete services below.
 
@@ -80,7 +80,8 @@ Each reason must be visible in a project, not only claimed.
 ## Rules for the website
 
 - Lead with the client's problem and result. Tools come second.
-- Label every project as course, university, hackathon or personal.
+- Describe each project by what it does and its result. Do not discuss how it was built or who wrote the code.
+- Label every project as course, university, hackathon or personal, and say when it was a team project.
 - Do not claim clients, testimonials or production use that do not exist.
 - Always give the test conditions next to a number.
 - Do not describe Amr as an expert or as a beginner. Show the work.
